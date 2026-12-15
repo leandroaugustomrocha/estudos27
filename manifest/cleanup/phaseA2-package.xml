@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Expense_Item__c.Category__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Soft_Drink__c</members>
+        <members>Soft_Drink_Order__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Create_a_Task_Flow</members>
+        <members>Initiate_Return</members>
+        <members>Update_Soft_Drink_Flow</members>
+        <name>FlowDefinition</name>
+    </types>
+    <version>68.0</version>
+</Package>
